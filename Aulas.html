@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aulas</title>
+  <link rel="shortcut icon" href="imagens/Mascote/coragem 01.png" type="image/x-icon">
+  <link rel="stylesheet" href="alunos02.css">
+</head>
+<body>
+  <header>
+    <img src="imagens/menu-burger-horizontal-svgrepo-com.svg" id="menu-icon">
+    <img src="imagens/Logo PNG.png">
+    <img src="imagens/profile-circle-svgrepo-com.svg" id="pfp">
+  </header>
+  
+  <div id="menu">
+    <img src="imagens/close white.svg" id="close-btn">
+    <a href="Página Inicial.html">Página Inicial</a>
+    <a href="Aulas.html">Aulas</a>
+    <a href="Biblioteca.html">Biblioteca</a>
+    <a href="Temas Semanais.html">Temas Semanais</a>
+    <a href="Enviar Redação.html">Enviar redação</a>
+  </div>
+
+  <div id="aulas">
+    <h1>Assista aqui as suas aulas!</h1>
+    <div id="aulas-conteiner">
+        <a class="aula" onclick="abriraula1()">Aula 1 — Apresentação<img src="imagens/go.svg"></a>
+        <a class="aula" onclick="abriraula2()">Aula 2 — O que é uma redação?<img src="imagens/go.svg"></a>
+        <a class="aula" onclick="abriraula3()">Aula 3 — Introdução<img src="imagens/go.svg" alt=""></a>
+        <a class="aula" onclick="abriraula4()"> Aula 4 — Desenvolvimento<img src="imagens/go.svg" alt=""></a>
+        <a class="aula" onclick="abriraula5()">Aula 5 — Conclusão<img src="imagens/go.svg" alt=""></a>
+    </div>
+  </div>
+
+  <div class="conteiner-aulas-open" id="aula1">
+    <a onclick="fecharaula1()"> <img src="/Na Ponta da Caneta/Área do Aluno 002/imagens/go.svg" alt=""> VOLTAR</a>
+    <video controls width="60%">
+      <source src="Vídeos/Apresentação.mp4" type="video/mp4">
+  </video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
